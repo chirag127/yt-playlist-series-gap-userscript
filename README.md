@@ -1,3 +1,5 @@
+> Maintained in [chirag127/yt-playlist-series-gap-userscript](https://github.com/chirag127/yt-playlist-series-gap-userscript). [Install](https://raw.githubusercontent.com/chirag127/yt-playlist-series-gap-userscript/main/yt-playlist-series-gap.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # YT Playlist Series Gap
 
 Is this series actually complete? The **Series gaps** button reads episode numbers out of the

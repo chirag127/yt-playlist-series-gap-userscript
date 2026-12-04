@@ -6,9 +6,9 @@
 // @author       chirag127
 // @license      MIT
 // @match        https://www.youtube.com/*
-// @require      https://raw.githubusercontent.com/chirag127/yt-core-lib/main/yt-core-lib-1.4.0.js
+// @require      https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js
 // @downloadURL  https://raw.githubusercontent.com/chirag127/yt-playlist-series-gap-userscript/main/yt-playlist-series-gap.user.js
-// @updateURL    https://raw.githubusercontent.com/chirag127/yt-playlist-series-gap-userscript/main/yt-playlist-series-gap.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/yt-playlist-series-gap-userscript/main/yt-playlist-series-gap.user.js
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_deleteValue
@@ -17,6 +17,8 @@
 // @connect      *
 // @noframes
 // @run-at       document-idle
+// @homepageURL  https://github.com/chirag127/yt-playlist-series-gap-userscript
+// @supportURL  https://github.com/chirag127/yt-playlist-series-gap-userscript/issues
 // ==/UserScript==
 
 (function () {
