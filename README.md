@@ -44,6 +44,17 @@ Follow the [install guide](https://github.com/chirag127/userscript-install-guide
 `@require`s [yt-core-lib](https://github.com/chirag127/yt-core-lib), which is never installed
 on its own.
 
+## Run and test
+
+Install in a userscript manager, open a playlist, click **Series gaps**. No build step.
+Static checks: see [okf/commands.md](okf/commands.md).
+
+## Project layout
+
+- `yt-playlist-series-gap.user.js`: the whole script.
+- `AGENTS.md`: agent rules.
+- `okf/`: knowledge bundle ([index](okf/index.md)).
+
 ## Docs
 
 Collection documentation is single-sourced in the workspace bundle: `c:\ws\docs\okf\`.
