@@ -57,4 +57,4 @@ Static checks: see [okf/commands.md](okf/commands.md).
 
 ## Docs
 
-Collection documentation is single-sourced in the workspace bundle: `c:\ws\docs\okf\`.
+Project knowledge lives in [okf/](okf/index.md). Collection-wide docs: [userscripts catalog](https://chirag127.github.io/userscripts/).
