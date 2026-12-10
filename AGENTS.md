@@ -1,7 +1,6 @@
-# AGENTS.md — YT Playlist Series Gap
+# yt-playlist-series-gap
 
-Read the collection rules first: [`../AGENTS.md`](../AGENTS.md). Documentation lives once in
-`c:\ws\docs\okf\` — do not create an `okf/` copy here.
+Read the collection [AGENTS.md](../../AGENTS.md) first.
 
 ## What this repo is
 
@@ -17,7 +16,7 @@ titles. Read-only.
    add a second regex table here — a pattern added in one place and not the other is how the
    two answers start disagreeing.
 5. **Never guess.** An unparseable title is skipped and counted, not assigned a number.
-6. **Core is required, pinned:** `@require …/yt-core-lib-1.3.0.js`. 1.3.0 reuses the
+6. **Core is required, pinned:** `@require …/yt-core-lib-1.4.0.js`. 1.3.0 reuses the
    `.ytk2-bar` already in the DOM; 1.2.0 drew one bar per script sandbox.
 
 ## Why the code looks the way it does
@@ -49,3 +48,11 @@ grep -c "innerHTML" yt-playlist-series-gap.user.js                 # must be 0
 
 Then run it against a series playlist whose gaps you already know (one with a deleted episode,
 one with a re-upload). Static checks alone are not a live test.
+
+## Why this file remains
+
+These rules preserve this script's platform-specific behavior and compatibility boundaries; the collection guide does not define them.
+
+## Local syntax check
+
+Run `node --check yt-playlist-series-gap.user.js` from this repository. This checks syntax, not installed or live-site behavior.
